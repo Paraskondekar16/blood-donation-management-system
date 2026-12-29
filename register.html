@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donor Registration | BloodCare India</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<nav class="navbar" aria-label="Main">
+<a href="index.html" class="logo">Blood<span>Care</span></a>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="find-donor.html">Find Donors</a></li>
+<li><a href="blood-banks.html">Blood Banks</a></li>
+<li><a href="camps.html">Camps</a></li>
+<li><a href="why-donate.html">Why Donate</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+<a href="register.html" class="nav-btn" aria-current="page">Become a Donor</a>
+</nav>
+</header>
+<main id="main">
+<section class="page-hero compact">
+<p class="tagline">VOLUNTARY DONOR REGISTRATION • INDIA</p>
+<h1>Donor <span>Interest Registration</span></h1>
+<p>Complete this sample Indian donor registration form aligned with NBTC age and weight criteria.</p>
+</section>
+<section class="form-layout">
+<aside class="form-aside">
+<h2>Your willingness can save lives across India.</h2>
+<p>This academic demonstration shows an Indian donor registration layout using +91 mobile numbers, Indian States/UTs, and 6-digit PIN codes. It does not submit or store personal information.</p>
+<div class="notice-box">
+<strong>NBTC Eligibility Note (India)</strong>
+<p>Per NBTC/MoHFW guidelines, donors must be 18–65 years old (first-time up to 60), weigh at least 45 kg, and have haemoglobin &ge; 12.5 g/dL. Final medical screening is done at an authorized blood centre.</p>
+</div>
+</aside>
+<form class="form-card" action="#done" method="get">
+<h2>Donor Details (India)</h2>
+<div class="form-grid">
+<div class="form-group">
+<label for="fullname">Full name</label>
+<input id="fullname" type="text" placeholder="e.g. Aarav Sharma" required>
+</div>
+<div class="form-group">
+<label for="age">Age (18–65 years)</label>
+<input id="age" type="number" min="18" max="65" placeholder="18–65" required>
+</div>
+<div class="form-group">
+<label for="weight">Weight in kg (min. 45 kg)</label>
+<input id="weight" type="number" min="45" max="200" placeholder="e.g. 60" required>
+</div>
+<div class="form-group">
+<label for="gender">Gender (optional)</label>
+<select id="gender">
+<option value="">Select</option>
+<option>Female</option>
+<option>Male</option>
+<option>Other</option>
+<option>Prefer not to say</option>
+</select>
+</div>
+<div class="form-group">
+<label for="blood-group">Blood group (if known)</label>
+<select id="blood-group" required>
+<option value="">Select blood group</option>
+<option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+<option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+<option>Not known</option>
+</select>
+</div>
+<div class="form-group">
+<label for="phone">Indian mobile number (+91)</label>
+<input id="phone" type="tel" pattern="[6-9][0-9]{9}" maxlength="10" title="Enter a 10-digit Indian mobile number starting with 6, 7, 8, or 9" placeholder="e.g. 9876543210" required>
+</div>
+<div class="form-group">
+<label for="email">Email address</label>
+<input id="email" type="email" placeholder="e.g. name@example.in">
+</div>
+<div class="form-group">
+<label for="state">State / Union Territory</label>
+<select id="state" required>
+<option value="">Select State / UT</option>
+<option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option>
+<option>Bihar</option><option>Chhattisgarh</option><option>Delhi (NCT)</option>
+<option>Goa</option><option>Gujarat</option><option>Haryana</option>
+<option>Himachal Pradesh</option><option>Jammu &amp; Kashmir</option><option>Jharkhand</option>
+<option>Karnataka</option><option>Kerala</option><option>Ladakh</option>
+<option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option>
+<option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option>
+<option>Odisha</option><option>Puducherry</option><option>Punjab</option>
+<option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option>
+<option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option>
+<option>Uttarakhand</option><option>West Bengal</option><option>Chandigarh</option>
+<option>Other Union Territory</option>
+</select>
+</div>
+<div class="form-group">
+<label for="city">City / District</label>
+<input id="city" type="text" placeholder="e.g. Pune, Bengaluru, Jaipur" required>
+</div>
+<div class="form-group">
+<label for="pincode">PIN Code (6 digits)</label>
+<input id="pincode" type="text" pattern="[1-9][0-9]{5}" maxlength="6" title="Enter a valid 6-digit Indian PIN code" placeholder="e.g. 411001" required>
+</div>
+<div class="form-group full-width">
+<label for="availability">Availability preference</label>
+<select id="availability">
+<option value="">Select preference</option>
+<option>Contact me for future camps (e-RaktKosh / Local)</option>
+<option>Contact me for general voluntary donation info</option>
+<option>Not currently available</option>
+</select>
+</div>
+<div class="form-group full-width">
+<label for="message">Additional message (optional)</label>
+<textarea id="message" rows="4" placeholder="Write a short message (e.g. preferred camp locality)"></textarea>
+</div>
+</div>
+<label class="check-row">
+<input type="checkbox" required>
+I understand that this is a demonstration form, nothing is stored, and I should enter dummy details only.
+</label>
+<button class="primary-btn form-submit" type="submit">Preview Form Submission</button>
+<p class="form-note">Demo only: no information is transmitted to a server or saved by this HTML/CSS project.</p>
+<p id="done" class="success" role="status">Preview complete. Your details were not sent or saved.</p>
+</form>
+</section>
+</main>
+<footer class="site-footer">
+<h3>BloodCare India</h3>
+<p>Connecting donors. Spreading hope. Supporting voluntary blood donation across India.</p>
+<div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="find-donor.html">Find Donors</a><a href="blood-banks.html">Blood Banks</a><a href="camps.html">Camps</a><a href="why-donate.html">Why Donate</a><a href="contact.html">Contact</a></div>
+<p class="copyright">&copy; 2026 BloodCare India. Academic mini project • Emergency: 112 | Ambulance: 108 | Health Helpline: 104</p>
+</footer>
+</body>
+</html>
